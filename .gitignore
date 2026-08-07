@@ -2,6 +2,11 @@
 .venv/
 venv/
 
+# ML artifacts
+*.keras
+*.onnx
+*.joblib
+
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
 */.ipynb_checkpoints/
