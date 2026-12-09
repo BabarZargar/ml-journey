@@ -101,14 +101,13 @@ The foundation of every ML engineer. Covering the core data science stack before
 
 ---
 
-## 🚀 Phase 3 — Projects
+## 🚀 Phase 4 — Projects
 
-*Coming soon — real world projects applying everything learned above.*
 
 | Project | Tech | Status |
 |---------|------|--------|
 | AI-Powered Recommendation Engine for Identifying Applicable Indian Standards for Procurement Specifications  | qwen for semantic search | ✅ |
-| NMT for English to Kashmiri | IndicTrans2 | 3rd place in KATHE AI competition |
+| NMT for English to Kashmiri | IndicTrans2 | 3rd place in KATHE AI competition ✅ |
 |ASR for Kashmiri a low resource language | Research work | In Progress |
 
 ---
