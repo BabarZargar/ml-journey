@@ -21,8 +21,9 @@ This repository documents my entire learning journey — every notebook, every c
 
 ```
 Phase 1 — Python Libraries        ████████████████████  Completed
-Phase 2 — ML Specialization       ██████████░░░░░░░░░░  Week 2
-Phase 3 — Projects & Applications ░░░░░░░░░░░░░░░░░░░░  Not Started
+Phase 2 — ML Specialization       ██████████████░░░░░░  Currently on Course 3 Unsupervised ML
+Phase 3 - DL Specialization       ░░░░░░░░░░░░░░░░░░░░  Currently on Sequence Models
+Phase 4 — Projects & Applications ██████████░░░░░░░░░░  Worked on machine translation and a project for SIH, currently working on ASR
 ```
 
 ---
@@ -79,16 +80,16 @@ The foundation of every ML engineer. Covering the core data science stack before
 |-------|--------|
 | Linear Regression | ✅ |
 | Gradient Descent | ✅ |
-| Logistic Regression | ⬜ |
-| Regularization | ⬜ |
+| Logistic Regression | ✅ |
+| Regularization | ✅ |
 
 ### Course 2 — Advanced Learning Algorithms
 | Topic | Status |
 |-------|--------|
-| Neural Networks | ⬜ |
-| Decision Trees | ⬜ |
-| Ensemble Methods | ⬜ |
-| ML Development Process | ⬜ |
+| Neural Networks | ✅ |
+| Decision Trees | ✅ |
+| Ensemble Methods | ✅ |
+| ML Development Process | ✅ |
 
 ### Course 3 — Unsupervised Learning
 | Topic | Status |
@@ -106,7 +107,9 @@ The foundation of every ML engineer. Covering the core data science stack before
 
 | Project | Tech | Status |
 |---------|------|--------|
-| TBD | TBD | ⬜ |
+| AI-Powered Recommendation Engine for Identifying Applicable Indian Standards for Procurement Specifications  | qwen for semantic search | ✅ |
+| NMT for English to Kashmiri | IndicTrans2 | 3rd place in KATHE AI competition |
+|ASR for Kashmiri a low resource language | Research work | In Progress |
 
 ---
 
